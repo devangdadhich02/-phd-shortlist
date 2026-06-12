@@ -1,0 +1,57 @@
+{
+  "student_id": "STU_20240101",
+  "name": "Priya Sharma",
+  "education": [
+    {
+      "degree": "B.Tech",
+      "field": "Computer Science and Engineering",
+      "institution": "Indian Institute of Technology Delhi",
+      "country": "India",
+      "year_start": 2017,
+      "year_end": 2021,
+      "grade": "9.1/10 CGPA"
+    },
+    {
+      "degree": "M.Sc",
+      "field": "Artificial Intelligence",
+      "institution": "University of Edinburgh",
+      "country": "United Kingdom",
+      "year_start": 2021,
+      "year_end": 2022,
+      "grade": "Distinction",
+      "thesis_title": "Uncertainty Quantification in Large Language Models for Clinical Decision Support",
+      "thesis_abstract": "Investigated conformal prediction and Monte Carlo dropout as calibration strategies for transformer-based models deployed in clinical triage settings, with evaluation on MIMIC-III and a private NHS dataset."
+    }
+  ],
+  "skills": [
+    "Python", "PyTorch", "JAX", "scikit-learn",
+    "Bayesian inference", "conformal prediction",
+    "transformer architectures", "RLHF",
+    "clinical NLP", "statistical modelling"
+  ],
+  "projects": [
+    "Built a calibrated intent classifier for a mental-health chatbot, reducing over-confident predictions by 38%.",
+    "Reproduced key results from Anthropic's Constitutional AI paper as a side project, exploring reward modelling instabilities.",
+    "Developed a retrieval-augmented generation pipeline for structured clinical notes, evaluated on PubMedQA."
+  ],
+  "publications": [
+    {
+      "title": "Calibrated Uncertainty in Clinical NLP: A Conformal Prediction Perspective",
+      "venue": "EMNLP 2023 Workshop on Clinical NLP",
+      "year": 2023,
+      "url": "https://aclanthology.org/2023.clinicalnlp",
+      "abstract": "We apply split conformal prediction to a suite of clinical text classification tasks and show that standard softmax confidence is poorly calibrated compared to conformal p-values, with coverage guarantees preserved at 95% level."
+    }
+  ],
+  "research_interests": [
+    "uncertainty quantification in machine learning",
+    "safe and reliable AI for healthcare",
+    "large language model alignment and evaluation",
+    "Bayesian deep learning",
+    "human-AI interaction in clinical settings"
+  ],
+  "target_countries": ["United Kingdom", "Canada", "Australia"],
+  "target_intake": "Fall 2025",
+  "intro_call_summary": "Priya is passionate about making AI systems trustworthy enough for high-stakes deployment. She is particularly drawn to the gap between benchmark performance and real-world reliability — models that look confident but are wrong in ways a clinician cannot detect. She wants to do a PhD that combines rigorous statistical methodology with a clear application focus in healthcare. She is open to both computer science and biomedical informatics departments. She has already reached out to one lab at Cambridge but has not heard back. She is specifically NOT interested in pure NLP without a reliability/safety angle.",
+  "raw_resume_text": "Priya Sharma | priya.sharma@example.com | linkedin.com/in/priyasharma-ai\n\nEDUCATION\nM.Sc Artificial Intelligence (Distinction) – University of Edinburgh, 2021–2022\nB.Tech Computer Science & Engineering (9.1 CGPA) – IIT Delhi, 2017–2021\n\nEXPERIENCE\nResearch Intern, DeepMind Health, London (Jun–Sep 2022)\n  - Worked on model calibration for diagnostic imaging classifiers\n  - Implemented temperature scaling and ensemble methods; improved ECE by 22%\n\nTEACHING ASSISTANT, IIT Delhi (2020–2021)\n  - Machine Learning (CS725); graded problem sets and led tutorial sessions\n\nSELECTED PUBLICATIONS\n  - Sharma et al., 'Calibrated Uncertainty in Clinical NLP', EMNLP-ClinicalNLP 2023\n\nSKILLS\nPython, PyTorch, JAX, HuggingFace Transformers, Stan, R\nBayesian inference, conformal prediction, RLHF, calibration\nClinical datasets: MIMIC-III, PubMedQA, NHS synthetic data"
+}

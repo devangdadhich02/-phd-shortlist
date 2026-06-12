@@ -1,0 +1,9 @@
+student_id,supervisor_id,institution,area,sent_at,outcome
+STU_20240101,A5031856973,University College London,uncertainty quantification in machine learning,2025-02-10,POSITIVE_REPLY
+STU_20240101,A5055000569,University of Toronto,safe and reliable AI for healthcare,2025-02-10,REJECT
+STU_20240101,A5089892421,University of Melbourne,Bayesian deep learning,2025-02-12,NO_REPLY
+STU_20240101,A5012345678,University of British Columbia,large language model alignment and evaluation,2025-02-15,INTERVIEW
+STU_20240101,A5087654321,University of Edinburgh,human-AI interaction in clinical settings,2025-02-15,WRONG_PERSON
+STU_20240101,A5099887766,Imperial College London,uncertainty quantification in machine learning,2025-02-20,ADMIT
+STU_20240101,A5066554433,McGill University,Bayesian deep learning,2025-02-20,REJECT
+STU_20240101,A5011223344,Monash University,safe and reliable AI for healthcare,2025-02-22,OUT_OF_OFFICE

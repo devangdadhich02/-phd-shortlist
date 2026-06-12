@@ -1,0 +1,52 @@
+{
+  "A5031856973::uncertainty quantification in machine learning": {
+    "pos": 1,
+    "neg": 0,
+    "neu": 0
+  },
+  "A5055000569::safe and reliable ai for healthcare": {
+    "pos": 0,
+    "neg": 1,
+    "neu": 0
+  },
+  "A5089892421::bayesian deep learning": {
+    "pos": 0,
+    "neg": 0,
+    "neu": 1
+  },
+  "A5012345678::large language model alignment and evaluation": {
+    "pos": 1,
+    "neg": 0,
+    "neu": 0
+  },
+  "A5087654321::human-ai interaction in clinical settings": {
+    "pos": 0,
+    "neg": 1,
+    "neu": 0
+  },
+  "A5099887766::uncertainty quantification in machine learning": {
+    "pos": 1,
+    "neg": 0,
+    "neu": 0
+  },
+  "A5066554433::bayesian deep learning": {
+    "pos": 0,
+    "neg": 1,
+    "neu": 0
+  },
+  "A5011223344::safe and reliable ai for healthcare": {
+    "pos": 0,
+    "neg": 0,
+    "neu": 1
+  },
+  "_seen_events": [
+    "STU_20240101|A5011223344|2025-02-22",
+    "STU_20240101|A5031856973|2025-02-10",
+    "STU_20240101|A5066554433|2025-02-20",
+    "STU_20240101|A5089892421|2025-02-12",
+    "STU_20240101|A5087654321|2025-02-15",
+    "STU_20240101|A5099887766|2025-02-20",
+    "STU_20240101|A5012345678|2025-02-15",
+    "STU_20240101|A5055000569|2025-02-10"
+  ]
+}

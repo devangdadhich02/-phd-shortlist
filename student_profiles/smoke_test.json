@@ -1,0 +1,26 @@
+{
+  "student_id": "SMOKE_001",
+  "name": "Test Student",
+  "education": [
+    {
+      "degree": "M.Sc",
+      "field": "Machine Learning",
+      "institution": "University of Edinburgh",
+      "country": "United Kingdom",
+      "year_start": 2022,
+      "year_end": 2023,
+      "grade": "Distinction",
+      "thesis_title": "Uncertainty Quantification in Neural Networks"
+    }
+  ],
+  "skills": ["Python", "PyTorch", "Bayesian inference"],
+  "projects": ["Built calibration pipeline for clinical NLP model"],
+  "publications": [],
+  "research_interests": [
+    "uncertainty quantification in machine learning",
+    "Bayesian deep learning"
+  ],
+  "target_countries": ["United Kingdom"],
+  "target_intake": "Fall 2025",
+  "intro_call_summary": "Interested in reliable ML for healthcare."
+}
